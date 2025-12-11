@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Metro Journey Tracker (MERN)
 
 A complete MERN implementation inspired by https://github.com/raj23csds-lab/metro-journey-tracker. This project provides a full-stack web app to plan metro journeys, compute routes, estimate fares and times, and manage saved trips.
@@ -54,3 +55,7 @@ Open http://localhost:5173
 
 ## Notes
 This codebase includes a compact metro graph model and algorithms to compute journeys. You can replace datasets with a larger network easily by updating the JSON seeds.
+=======
+# journey-tracker
+Full-stack project
+>>>>>>> d43b6f5572d7eaec562e9594bcc980caaf161cc4
